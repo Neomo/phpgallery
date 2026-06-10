@@ -1,0 +1,6 @@
+{
+  "name": "随机图片展示与PHP程序生成器",
+  "description": "一个功能齐全的随机图片展示系统。既包含本地目录扫描、分类管理、图片元数据及多维度统计的React/Node.js全栈实时预览，也提供可一键下载/复制的单文件PHP随机图片展示程序。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
